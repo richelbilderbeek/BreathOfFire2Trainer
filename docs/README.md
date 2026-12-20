@@ -15,7 +15,3 @@ The AI of the trainer is not very smart, but the number of fights is about 6.5 p
 ![Step 2](pics/2.png)
 
 ![Step 3](pics/3.png)
-
-## Links
-
-- [Source code](https://github.com/richelbilderbeek/BreathOfFire2Trainer)
